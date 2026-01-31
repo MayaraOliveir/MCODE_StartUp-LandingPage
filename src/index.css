@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Aqui temos 3 diretivas especiais do tailwind, essas linhas são o que nos permitem usar o tailwind em todo o app. */
+
+@layer base{
+  body{
+    @apply bg-black text-white relative font-sans h-screen overflow-x-hidden;
+  }
+}
